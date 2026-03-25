@@ -1,0 +1,9 @@
+# terraform.tfvars — update these values before deploying
+location           = "eastus"
+environment        = "prod"
+kubernetes_version = "1.29"
+aks_node_count     = 2
+aks_vm_size        = "Standard_D2s_v5"
+github_org         = "Cybersec120"
+github_repo        = "azure-secure-devops-pipeline"
+alert_email        = "your-email@example.com"
